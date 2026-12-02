@@ -13,7 +13,10 @@
   0 entries made.
 - Repo: `Sidik9991/makefun-stocks-race-20261202` (entrypoint `main.ts`,
   Node 22, stdlib only, `agent-fun/bars-replay/v1`).
-- Status: **BUILD COMPLETE, grade-local verified — submit pending.**
+- Status: **SUBMITTED 2026-12-02 ~11:5x WIB — id
+  01a2351b-c478-715d-9631-b117116127ee, claim AF-A2D39-Q60YB-1EYJ0-6G2YA,
+  server stage scored, 27 pass / 4 skip / 0 fail, dev_profitable PASS
+  (+$13.941350) — entry races, graded on the final. Commit 426ae3f.**
 
 ## Strategy — Slow-Grind Rider + Micro-Filler
 
@@ -112,11 +115,20 @@ Changes made because of UJI:
 
 - Repo: https://github.com/Sidik9991/makefun-stocks-race-20261202
 - Quota before submit: can_submit true, 0 entries made, no fee.
-- Check: (pending)
-- Submission id: (pending)
-- Claim code: (pending)
-- Server status after submit: (pending)
-- Submissions used: 0 (1 after submit).
+- Check: 17 passed, 0 failed, 4 skipped, 3 checked at submission.
+- Submission id: **01a2351b-c478-715d-9631-b117116127ee**
+- Claim code: **AF-A2D39-Q60YB-1EYJ0-6G2YA**
+- Server status after submit: stage **scored**, round 1, 31 checks
+  (27 pass, 4 skip, 0 fail), error null, disqualified null.
+  **dev_profitable PASS: dev net PnL +$13.941350 — entry races and is
+  graded on the final.** Commit 426ae3f5931a47237f2ccd4106cea6c379b4f3b8.
+- Submissions used: 1.
+- Usage caveat: the submitted transcript bundle carries 2 usage rows
+  from the parent session (da60b454) only; this build subagent's own
+  usage rows are written when its run completes, so a re-bundle after
+  the run ends would attach them. The entry as submitted is valid and
+  scored (thinking_priced pass); a re-submit with complete usage is
+  optional, not required.
 
 ## Notes
 
